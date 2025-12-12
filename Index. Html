@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8" />
+<title>3RL. STREETWEAR</title>
+<style>
+  body { font-family: Arial, sans-serif; margin: 0; background: #ffffff; color: #000; }
+  .hero { background: #ff7a00; padding: 60px 20px; text-align: center; color: #fff; }
+  .hero h1 { margin: 0; font-size: 36px; }
+  .hero p { font-size: 20px; margin-top: 10px; }
+  .btn { display: inline-block; padding: 12px 25px; background: #fff; color: #ff7a00; border-radius: 8px; margin-top: 20px; font-weight: bold; text-decoration: none; }
+  .section { padding: 40px 20px; text-align: center; }
+  .product { border: 2px solid #ff7a00; border-radius: 15px; padding: 20px; max-width: 400px; margin: auto; }
+  .product h2 { color: #ff7a00; }
+  .why div { margin: 15px 0; font-size: 18px; }
+  .contact { background: #ff7a00; color: #fff; padding: 40px 20px; text-align: center; }
+  .contact a { color: #fff; font-size: 20px; font-weight: bold; text-decoration: none; }
+  input, textarea { width: 100%; padding: 10px; margin: 5px 0 15px 0; border-radius: 8px; border: 1px solid #ccc; }
+  .form-btn { background: #ff7a00; color: #fff; padding: 12px 25px; border: none; border-radius: 8px; font-weight: bold; cursor: pointer; }
+</style>
+</head>
+<body>
+
+<!-- HERO -->
+<div class="hero">
+  <h1>3RL. STREETWEAR</h1>
+  <p>أسلوب إسلامي بروح Streetwear عصرية</p>
+  <a class="btn" href="#orderForm">اطلب الآن</a>
+</div>
+
+<!-- PRODUCT -->
+<div class="section">
+  <div class="product">
+    <h2>Hoodie 3RL — White Edition</h2>
+    <p><strong>السعر:</strong> 199 MAD</p>
+    <p><strong>المقاسات:</strong> S / M / L / XL</p>
+    <p><strong>المميزات:</strong><br>خامة ممتازة — تصميم إسلامي عصري — جودة عالية — مريح لجميع المواسم</p>
+  </div>
+</div>
+
+<!-- WHY 3RL -->
+<div class="section why">
+  <h2 style="color:#ff7a00">لماذا تختار 3RL؟</h2>
+  <div>🔥 هوية إسلامية عصرية</div>
+  <div>🔥 جودة ممتازة</div>
+  <div>🔥 أسعار مناسبة</div>
+  <div>🔥 خدمة واتساب سريعة</div>
+</div>
+
+<!-- ORDER FORM -->
+<div class="section" id="orderForm">
+  <h2 style="color:#ff7a00">اطلب منتجك الآن</h2>
+  <form action="https://wa.me/212656144084" method="get" target="_blank">
+    <input type="hidden" name="text" value="طلب Hoodie 3RL — White Edition | الاسم: | العنوان: | رقم الهاتف: | المقاس: | اللون: ">
+    <input type="text" name="name" placeholder="الاسم" required>
+    <input type="text" name="address" placeholder="العنوان" required>
+    <input type="tel" name="phone" placeholder="رقم الهاتف" required>
+    <input type="text" name="size" placeholder="المقاس" required>
+    <input type="text" name="color" placeholder="اللون" required>
+    <button type="submit" class="form-btn">إرسال الطلب عبر واتساب</button>
+  </form>
+</div>
+
+<!-- CONTACT -->
+<div class="contact">
+  <h2>التواصل</h2>
+  <p>رقم الهاتف: 0656144084</p>
+  <a href="https://wa.me/212656144084">تواصل عبر واتساب</a>
+</div>
+
+</body
